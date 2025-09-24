@@ -1,0 +1,22 @@
+{
+  // Use o IntelliSense para saber mais sobre os atributos possíveis.
+  // Focalizar para exibir as descrições dos atributos existentes.
+  // Para obter mais informações, acesse: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Current File",
+      "request": "launch",
+      "mainClass": "${file}"
+    },
+    {
+      "type": "java",
+      "name": "TinyDirServer",
+      "request": "launch",
+      "mainClass": "TinyDirServer",
+      "projectName": "sist-distribuidos_daed486b",
+      "args": "C:/Users/matheus.nedel/Documents/siteteste"
+    }
+  ]
+}
